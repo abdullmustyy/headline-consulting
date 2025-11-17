@@ -12,14 +12,11 @@ import LayerImg from "@/assets/images/pngs/layer.png";
 import SamanthaAvatar from "@/assets/images/pngs/samantha.png";
 import ShapeImg from "@/assets/images/pngs/shape.png";
 import DiceFour from "@/assets/images/svgs/DiceFour.svg";
-import DoorOpen from "@/assets/images/svgs/DoorOpen.svg";
 import DropboxLogo from "@/assets/images/svgs/DropboxLogo.svg";
 import Facebook from "@/assets/images/svgs/Facebook.svg";
-import FileDoc from "@/assets/images/svgs/FileDoc.svg";
 import FilePlus from "@/assets/images/svgs/FilePlus.svg";
 import Instagram from "@/assets/images/svgs/Instagram.svg";
 import LinkedIn from "@/assets/images/svgs/LinkedIn.svg";
-import NavigationArrow from "@/assets/images/svgs/NavigationArrow.svg";
 import X from "@/assets/images/svgs/X.svg";
 
 export const navLinks = [
@@ -46,15 +43,9 @@ export const ourServices = [
     },
     {
         icon: DropboxLogo,
-        heading: "Risk Management\n and Insurance",
+        heading: "Risk Advisory\n and Insurance",
         description:
-            "We design innovative travel programs and solutions that support business expansion, cultural exchange, and global partnerships.",
-    },
-    {
-        icon: DoorOpen,
-        heading: "IT\n Solutions",
-        description:
-            "Our technology experts help organizations implement, integrate, and manage digital systems that improve efficiency and drive transformation.",
+            "We help organizations identify, assess, and manage potential risks that could impact their operations, then provide solutions to ensure business continuity.",
     },
     {
         icon: FilePlus,
@@ -63,16 +54,10 @@ export const ourServices = [
             "From financial planning and advisory to risk management, we ensure businesses make smart, data-driven financial decisions for long-term stability.",
     },
     {
-        icon: NavigationArrow,
-        heading: "Quality\n Resourcing",
+        icon: FilePlus,
+        heading: "Trainings and\n Capacity Development",
         description:
-            "We connect businesses with the right talent, tools, and resources to deliver high-quality outcomes and strengthen internal capabilities.",
-    },
-    {
-        icon: FileDoc,
-        heading: "Product\n Management",
-        description:
-            "We support companies in developing, launching, and managing products that meet market needs and achieve commercial success.",
+            "We design and deliver impactful training programs that build leadership and organizational capabilities and empower individuals to continuous improvement.",
     },
 ];
 

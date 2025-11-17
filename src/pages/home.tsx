@@ -184,7 +184,7 @@ export default function Home() {
                     </p>
                 </div>
 
-                <div className="mt-10 grid md:grid-cols-3 gap-3">
+                <div className="mt-10 grid md:grid-cols-2 gap-3">
                     {ourServices.map(
                         ({ icon, description, heading }, index) => (
                             <div
@@ -222,7 +222,7 @@ export default function Home() {
                     </div>
 
                     <Link
-                        to=""
+                        to="/about-us"
                         className={cn(
                             buttonVariants({ variant: "secondary" }),
                             "w-fit",

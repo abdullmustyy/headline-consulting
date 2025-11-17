@@ -1,7 +1,5 @@
 import BusinessServiceImg from "@/assets/images/pngs/business-service.png";
 import FinancialServiceImg from "@/assets/images/pngs/financial-service.png";
-import ITSolutionsImg from "@/assets/images/pngs/it-solutions.png";
-import ProductMgmtImg from "@/assets/images/pngs/product-mgmt.png";
 import QualityRscImg from "@/assets/images/pngs/quality-rsc-services.png";
 import RiskMgmtImg from "@/assets/images/pngs/risk-mgmt-service.png";
 
@@ -18,22 +16,12 @@ export const impactServices = [
     },
     {
         image: RiskMgmtImg,
-        heading: "Risk Management and Insurance",
-        description: `The travel and aviation industry is fast-paced and constantly evolving. We provide specialized consulting services to help airlines, agencies, and related businesses stay efficient, profitable, and customer-centered. Our expertise covers everything from operational efficiency and compliance to customer experience design and digital transformation.\n\nWe help you streamline ticketing, reservations, and logistics while improving cost management and safety standards. With deep industry insights, we guide you on adapting to new regulations and technologies. Our solutions are designed to increase agility in an unpredictable global market. We partner with you to ensure your business takes flight with confidence and sustainability.`,
+        heading: "Risk Advisory and Insurance",
+        description: `Navigating uncertainty is critical to sustaining business growth. Our risk advisory and insurance services help organizations identify vulnerabilities, assess exposures, and develop effective strategies to mitigate risk.\n\nWe provide expert guidance on enterprise risk management, regulatory compliance, and insurance solutions that safeguard your assets and ensure business continuity. Through proactive assessment and tailored protection strategies, Headline Consulting helps you minimize disruptions and build resilience in an ever-changing business environment.`,
     },
     {
         image: QualityRscImg,
-        heading: "Quality Resourcing",
-        description: `In today's global market, sourcing the right products and partners can make or break a business. We provide end-to-end sourcing solutions that guarantee quality, reliability, and cost efficiency. Our team connects you with trusted suppliers and ensures that procurement processes are transparent and effective. We help you evaluate vendors, negotiate contracts, and build sustainable supply chains.\n\nBy leveraging our network and expertise, we reduce risks of delays, defects, or inflated costs. Our sourcing strategies also focus on long-term relationships rather than one-off transactions. With Headline Consulting, you gain peace of mind knowing your sourcing decisions are aligned with quality and growth objectives.`,
-    },
-    {
-        image: ITSolutionsImg,
-        heading: "IT Solutions",
-        description: `Technology is no longer optional, it is the backbone of every successful organization. Our IT consulting services are tailored to help businesses embrace innovation while maintaining security and efficiency. We provide guidance on digital transformation, cloud adoption, cybersecurity, and IT infrastructure optimization. Our team helps you select, implement, and manage technologies that align with your business objectives.\n\nWhether it's automating processes, integrating new platforms, or managing data securely, we create solutions that simplify complexity. We also focus on scalability, ensuring your systems grow as your business expands. With Headline Consulting, you gain a partner who transforms technology into a true business advantage`,
-    },
-    {
-        image: ProductMgmtImg,
-        heading: "Product Management",
-        description: `Great products don't just happen, they are built with strategy and precision. We provide product management consulting to guide your ideas from concept to market success. Our team supports every stage of the product lifecycle, from research and development to launch and continuous improvement. We help you align product features with customer needs while keeping costs and timelines realistic.\n\nWith data-driven insights, we improve decision-making around pricing, positioning, and growth strategies. Our approach ensures that your products not only meet market demand but also create long-lasting value. Whether you are developing a new solution or improving an existing one, we partner with you to maximize impact.`,
+        heading: "Trainings and Capacity Development",
+        description: `We believe that people are the foundation of every successful organization. Our training and capacity development programs are designed to equip individuals, teams, and leaders with the practical skills and knowledge required to perform at their best.\n\nFrom leadership and management training to specialized technical and soft-skill programs, we tailor each session to meet your organization’s goals. Our approach blends experiential learning, expert facilitation, and measurable outcomes, ensuring every participant leaves empowered to create real impact within their role.`,
     },
 ];
